@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/
+.venv/
+venv/
+mlruns/
+cache/
+output/
+
+# The full public UserBehavior.csv is about 3.4GB, so keep it outside git.
+UserBehavior.csv
+*.parquet
+
