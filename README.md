@@ -4,7 +4,7 @@
 
 ## 数据说明
 
-原始 `UserBehavior.csv` 来自阿里云天池公开数据集：[User Behavior Data from Taobao for Recommendation](https://tianchi.aliyun.com/dataset/649)。完整文件约 3.4GB、1 亿行，不适合直接提交到 GitHub。仓库内提供 `data/UserBehavior_sample.csv` 作为小样本演示数据；如需运行完整实验，请从天池下载完整 `UserBehavior.csv` 并放在项目根目录，文件已通过 `.gitignore` 排除。
+原始 `UserBehavior.csv` 来自阿里云天池公开数据集：[User Behavior Data from Taobao for Recommendation](https://tianchi.aliyun.com/dataset/649)。完整文件约 3.4GB、1 亿行。仓库内提供 `data/UserBehavior_sample.csv` 作为小样本演示数据；如需运行完整实验，请从天池下载完整 `UserBehavior.csv` 并放在项目根目录，文件已通过 `.gitignore` 排除。
 
 ## 项目结构
 
